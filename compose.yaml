@@ -1,0 +1,12 @@
+services:
+  skilog:
+    build: .
+    ports:
+      - "127.0.0.1:8050:8050"
+    environment:
+      ADD_ENTRY_PASSWORD: "${ADD_ENTRY_PASSWORD:-}"
+    volumes:
+      - ski_data:/app/Data
+
+volumes:
+  ski_data:
