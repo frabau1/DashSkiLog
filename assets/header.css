@@ -1,0 +1,29 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 1rem 0 0.5rem;
+  min-width: 0;
+}
+
+.app-header-title {
+  margin: 0;
+}
+
+.ski-map-tooltip-wrap {
+  width: 33vw !important;
+  max-width: 33vw !important;
+  white-space: normal !important;
+}
+
+.ski-map-tooltip {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.ski-map-tooltip td,
+.ski-map-tooltip th {
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

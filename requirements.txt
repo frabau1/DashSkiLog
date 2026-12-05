@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+pyarrow
+openpyxl
+requests
+pycountry
+
+# Geospatial (GeoParquet via pyarrow; pyogrio optional for other formats)
+geopandas
+shapely
+pyogrio
+pyproj
+# Dash app
+dash==2.15.0
+dash-ag-grid
+dash-leaflet
+dash-bootstrap-components
+plotly
